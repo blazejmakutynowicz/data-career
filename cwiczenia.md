@@ -1,7 +1,7 @@
 # Nagłówek
 ## Sekcja poziomu drugiego
 
-teraz zdanie z jednym **pogrubionym** i jedym z *kursywą* 
+teraz zdanie z jednym **pogrubionym** i jednym z *kursywą* 
 
 lista z 3 punktami
 - jeden
@@ -17,9 +17,7 @@ lista numerowana
 echo "tekst"
 ```
 
-`
-git status
-`
+słowo przed `git status` słowo po
 
 [moj profil github](https://github.com/blazejmakutynowicz)
 
