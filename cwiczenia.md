@@ -1,7 +1,7 @@
 # Nagłówek
-## Sekacja poziomu drugiego
+## Sekcja poziomu drugiego
 
-teraz zdanie z jedym **pogrubionym** i jedym z *kursywą* 
+teraz zdanie z jednym **pogrubionym** i jedym z *kursywą* 
 
 lista z 3 punktami
 - jeden
@@ -16,6 +16,11 @@ lista numerowana
 ```bash
 echo "tekst"
 ```
+
+`
+git status
+`
+
 [moj profil github](https://github.com/blazejmakutynowicz)
 
 | kolumna | kolumna |
