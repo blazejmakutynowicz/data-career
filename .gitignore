@@ -1,4 +1,5 @@
-# Not to track
+# Gitignore
+## Not to track
 *.env 
 *.bak
 *.mdf
