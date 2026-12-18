@@ -9,20 +9,23 @@ My goal is to develop a solid foundation for working with data.
 
 ## Tech Stack
 
+### Working with
 - SQL Server
 - T-SQL
 - Git and GitHub
 - Markdown
 - Bash
+
+### Learning
 - Python
 - JSON
 
 ## Road Map
 | Stage | Topic | Status |
 |---|---|---|
-| 1 | SQL and T-SQL fundamentals | In progress |
-| 2 | Git, GitHub, and documentation | In progress |
-| 3 | Python fundamentals for data | Planned |
+| 1 | Git, GitHub, Markdown, JSON, SQL Server | In progress |
+| 2 | Python + T-SQL (mid-level)) | Learning |
+| 3 | Data modeling and data warehouses | Planned |
 
 ## Repository Structure
 
