@@ -24,7 +24,7 @@ My goal is to develop a solid foundation for working with data.
 | Stage | Topic | Status |
 |---|---|---|
 | 1 | Git, GitHub, Markdown, JSON, SQL Server | In progress |
-| 2 | Python + T-SQL (mid-level)) | Learning |
+| 2 | Python + T-SQL (mid-level) | Learning |
 | 3 | Data modeling and data warehouses | Planned |
 
 ## Repository Structure
